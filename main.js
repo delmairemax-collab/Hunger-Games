@@ -3,7 +3,7 @@ let boutonTheme = document.getElementById("boutonTheme");
 let cartes = document.querySelectorAll(".personnage, .district, .tome, .film, .liste-liens li");
 
 if (localStorage.getItem("modeClair") === "oui") {
-  document.querySelector("body").classList.add("light");   // ⭐
+  document.querySelector("body").classList.add("light");   
   cartes.forEach(function (carte) {
     carte.classList.add("light");
   });
@@ -11,7 +11,7 @@ if (localStorage.getItem("modeClair") === "oui") {
 
 boutonTheme.addEventListener("click", function () {
 
-  document.querySelector("body").classList.toggle("light");   // ⭐
+  document.querySelector("body").classList.toggle("light");   
 
   cartes.forEach(function (carte) {
     carte.classList.toggle("light");

@@ -10,16 +10,10 @@
 
 <body>
 
-        <header>
+       <header>
         <button id="boutonBurger">☰</button>
         <h1>Hunger Games</h1>
         <p>Puisse le sort vous être favorable</p>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="personnages.html">Personnages</a>
-            <a href="districts.html">Panem &amp; Districts</a>
-            <a href="infos.html">Livres &amp; Films</a>
-        </nav>
         <button id="boutonTheme">Mode clair</button>
     </header>
 
@@ -31,8 +25,13 @@
     </div>
 
     <main>
-        <section id="presentation">
-            <h2>L'histoire en bref</h2>
+        <div class="onglets">
+            <button class="onglet actif">L'histoire en bref</button>
+            <button class="onglet">Résumé des tomes</button>
+        </div>
+
+        <section id="presentation" class="contenu-onglet visible">
+        <h2>L'histoire en bref</h2>
             <p>
                 Hunger Games se déroule à Panem, une nation née des ruines de l'Amérique du Nord après une catastrophe
                 non précisée. Le pays est dirigé d'une main de fer par le Capitole, une capitale riche et futuriste, qui
@@ -62,8 +61,8 @@
             </p>
         </section>
 
-        <section id="resume-tomes">
-            <h2>Résumé des tomes</h2>
+        <section id="resume-tomes" class="contenu-onglet">
+        <h2>Résumé des tomes</h2>
             <div class="tome">
                 <h3>Tome 1 — Hunger Games (2008)</h3>
                 <p>

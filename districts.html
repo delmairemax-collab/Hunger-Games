@@ -9,17 +9,10 @@
 </head>
 
 <body>
-
-      <header>
+    <header>
         <button id="boutonBurger">☰</button>
         <h1>Hunger Games</h1>
         <p>Puisse le sort vous être favorable</p>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="personnages.html">Personnages</a>
-            <a href="districts.html">Panem &amp; Districts</a>
-            <a href="infos.html">Livres &amp; Films</a>
-        </nav>
         <button id="boutonTheme">Mode clair</button>
     </header>
 
@@ -31,7 +24,12 @@
     </div>
 
     <main>
-        <section id="panem">
+        <div class="onglets">
+            <button class="onglet actif">Panem &amp; le Capitole</button>
+            <button class="onglet">Les 13 districts</button>
+        </div>
+
+        <section id="panem" class="contenu-onglet visible">
             <h2>Panem</h2>
             <p>
                 Panem est le pays fictif dans lequel se déroule toute la saga. Né sur les ruines de l'Amérique du Nord
@@ -41,9 +39,7 @@
                 District 13 officiellement rayé de la carte — même si l'on découvre plus tard qu'il existe toujours,
                 caché sous terre.
             </p>
-        </section>
 
-        <section id="capitole">
             <h3 class="souscat">La capitale</h3>
             <div class="district">
                 <img src="Images/Le Capitol.jpg" alt="Le Capitole">
@@ -59,7 +55,7 @@
             </div>
         </section>
 
-        <section id="districts">
+        <section id="districts" class="contenu-onglet">
             <h3 class="souscat">Les 13 districts</h3>
 
             <div class="district">

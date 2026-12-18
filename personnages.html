@@ -10,16 +10,10 @@
 
 <body>
 
-     <header>
+    <header>
         <button id="boutonBurger">☰</button>
         <h1>Hunger Games</h1>
         <p>Puisse le sort vous être favorable</p>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="personnages.html">Personnages</a>
-            <a href="districts.html">Panem &amp; Districts</a>
-            <a href="infos.html">Livres &amp; Films</a>
-        </nav>
         <button id="boutonTheme">Mode clair</button>
     </header>
 
@@ -31,7 +25,16 @@
     </div>
 
     <main>
-        <section id="personnages">
+        <div class="onglets">
+            <button class="onglet actif">Principaux</button>
+            <button class="onglet">Antagonistes</button>
+            <button class="onglet">Film 1</button>
+            <button class="onglet">Film 2</button>
+            <button class="onglet">La Révolte</button>
+        </div>
+
+        <!-- Onglet 1 : Personnages principaux -->
+        <section class="contenu-onglet visible">
             <h2>Personnages</h2>
 
             <h3 class="souscat">Personnages principaux</h3>
@@ -126,7 +129,10 @@
                     </p>
                 </div>
             </div>
+        </section>
 
+        <!-- Onglet 2 : Antagonistes -->
+        <section class="contenu-onglet">
             <h3 class="souscat">Antagonistes de la révolte</h3>
 
             <div class="personnage">
@@ -163,7 +169,10 @@
                     </p>
                 </div>
             </div>
+        </section>
 
+        <!-- Onglet 3 : Film 1 -->
+        <section class="contenu-onglet">
             <h3 class="souscat">Personnages importants du 1er film — Hunger Games</h3>
 
             <div class="personnage">
@@ -199,7 +208,10 @@
                     </p>
                 </div>
             </div>
+        </section>
 
+        <!-- Onglet 4 : Film 2 -->
+        <section class="contenu-onglet">
             <h3 class="souscat">Personnages importants du 2e film — L'Embrasement</h3>
 
             <div class="personnage">
@@ -236,7 +248,10 @@
                     </p>
                 </div>
             </div>
+        </section>
 
+        <!-- Onglet 5 : La Révolte -->
+        <section class="contenu-onglet">
             <h3 class="souscat">Personnages importants des films La Révolte (1 & 2)</h3>
 
             <div class="personnage">
@@ -255,7 +270,6 @@
                     </p>
                 </div>
             </div>
-
         </section>
     </main>
 

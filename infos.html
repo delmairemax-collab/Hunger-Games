@@ -10,16 +10,10 @@
 
 <body>
 
-       <header>
+      <header>
         <button id="boutonBurger">☰</button>
         <h1>Hunger Games</h1>
         <p>Puisse le sort vous être favorable</p>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="personnages.html">Personnages</a>
-            <a href="districts.html">Panem &amp; Districts</a>
-            <a href="infos.html">Livres &amp; Films</a>
-        </nav>
         <button id="boutonTheme">Mode clair</button>
     </header>
 
@@ -31,8 +25,13 @@
     </div>
 
     <main>
-        <section id="chronologie">
-            <h2>Chronologie de publication</h2>
+        <div class="onglets">
+            <button class="onglet actif">Chronologie</button>
+            <button class="onglet">Où lire et regarder</button>
+        </div>
+
+        <section id="chronologie" class="contenu-onglet visible">
+        <h2>Chronologie de publication</h2>
             <p>
                 Hunger Games est sorti en livre avant d'être adapté au cinéma. Voici l'ordre de publication des livres
                 et les films qui en sont tirés, avec leur bande-annonce :
@@ -120,8 +119,8 @@
             </div>
         </section>
 
-        <section id="acheter-regarder">
-            <h2>Où lire et regarder</h2>
+        <section id="acheter-regarder" class="contenu-onglet">
+        <h2>Où lire et regarder</h2>
 
             <h3 class="souscat">Acheter les livres</h3>
             <p>

@@ -32,22 +32,6 @@ header p {
   text-align: center;
 }
 
-nav {
-  margin-top: 20px;
-}
-
-nav a {
-  color: #f0f0f0;
-  text-decoration: none;
-  margin: 0 15px;
-  font-size: 16px;
-  transition: color 0.3s;
-}
-
-nav a:hover {
-  color: #b71c1c;
-}
-
 main {
   width: 800px;
   margin: 0 auto;
@@ -266,9 +250,55 @@ footer a {
   color: #ff6b6b;
 }
 
+main p {
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.intro {
+  font-size: 20px;
+  font-style: italic;
+  margin-bottom: 25px;
+}
+
+.infos-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.info-carte {
+  background-color: #242424;
+  border-radius: 8px;
+  padding: 18px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-carte:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(183, 28, 28, 0.4);
+}
+
+.info-carte h3 {
+  color: #b71c1c;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.info-carte p {
+  font-size: 15px;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.resume {
+  font-style: italic;
+  color: #b71c1c;
+}
 
 body.light {
-  background-image: url("Images/Fond\ clair.png");
+  background-image: url("Images/Fond_clair.png.png");
   color: #1a1a1a;
 }
 
@@ -277,18 +307,17 @@ body.light .souscat {
 }
 
 body.light header {
-  background-image: url("Images/Entète\ Claire.webp");
+  background-image: url("Images/Entete_clair.png.webp");
   background-size: 2170px auto;
 }
 
 body.light header p,
-body.light nav a,
 body.light #boutonBurger {
   color: #2b2b2b;
 }
 
 body.light footer {
-  background-image: url("Images/Pied\ De\ Page\ Calire.webp");
+  background-image: url("Images/Pied_clair.png.webp");
   background-size: 851px auto;
   color: #2b2b2b;
 }
@@ -297,7 +326,6 @@ body.light footer a {
   color: #2b2b2b;
 }
 
-/* Les cartes en mode clair */
 .light {
   background-color: #ffffff;
   box-shadow: 3px 3px 8px #cccccc;
@@ -312,6 +340,10 @@ main .light p {
   background-color: #ffffff;
 }
 
+main .info-carte.light h3,
+main .light .resume {
+  color: #b71c1c;
+}
 
 #boutonTheme {
   margin-top: 20px;
@@ -382,4 +414,70 @@ body.light #boutonTheme:hover {
 
 #menuLateral a:hover {
   color: #b71c1c;
+}
+
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.onglet {
+  padding: 10px 20px;
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  color: #f0f0f0;
+  background-color: #242424;
+  border: 2px solid #b71c1c;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.onglet:hover {
+  background-color: #3a1a1a;
+}
+
+.onglet.actif {
+  background-color: #b71c1c;
+}
+
+.contenu-onglet {
+  display: none;
+}
+
+.contenu-onglet.visible {
+  display: block;
+  animation: apparition 0.5s;
+}
+
+@keyframes apparition {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body.light .onglet {
+  background-color: #f4ece0;
+  color: #2b2b2b;
+}
+
+body.light .onglet.actif {
+  background-color: #b71c1c;
+  color: #ffffff;
+}
+
+.info-carte.light {
+  border: 1px solid #333333;
+  box-shadow: 3px 3px 8px #cccccc;
+}
+
+.info-carte.light:hover {
+  box-shadow: 0 8px 16px rgba(183, 28, 28, 0.4);
 }
